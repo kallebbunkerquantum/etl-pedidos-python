@@ -1,0 +1,7 @@
+[
+  {"id": 101, "cliente": "  joão silva ", "email": "JOAO@EMAIL.COM", "valor": "150.50", "status": "aprovado"},
+  {"id": 102, "cliente": "maria souza", "email": "maria@email.com", "valor": "89.90", "status": "cancelado"},
+  {"id": 103, "cliente": "  carlos pereira", "email": "CARLOS@EMAIL.COM ", "valor": "320.00", "status": "aprovado"},
+  {"id": 104, "cliente": "", "email": "erro@email.com", "valor": "50.00", "status": "aprovado"},
+  {"id": 105, "cliente": "ana costa ", "email": "Ana.Costa@Email.com", "valor": "210.75", "status": "aprovado"}
+]
